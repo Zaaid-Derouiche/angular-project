@@ -1,0 +1,18 @@
+<form (ngSubmit)="onSubmit()">
+  <!-- Email avec signal -->
+  <input
+    type="email"
+    name="email"
+    [value]="email()"
+    (input)="onEmailInput($event)"
+    placeholder="Entrer votre email"
+  />
+
+  <!-- Nom avec ngModel (two-way binding) -->
+  <input type="text" name="nom" [(ngModel)]="nom" placeholder="Entrer votre nom" />
+
+  <button type="submit">Envoyer</button>
+</form>
+
+<p>Email : {{ email() }}</p>
+<p>Nom : {{ nom }}</p>

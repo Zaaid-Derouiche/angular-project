@@ -1,9 +1,10 @@
 import { Component, computed, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { UserForm } from '../forms/user-form/user-form';
 
 @Component({
   selector: 'app-home',
-  imports: [CommonModule],
+  imports: [CommonModule, UserForm],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
